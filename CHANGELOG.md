@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.1 (unreleased)
+## 0.1.1 (alpha, 2026-12-13)
 
 - Check for changes to inclusion and exclusion rules even when a REST page fails. Report REST coverage separately in `coverage.rest_complete`.
 - Identify Google News sitemaps by their XML markup instead of their filenames.
