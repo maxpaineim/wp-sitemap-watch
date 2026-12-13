@@ -1,0 +1,5 @@
+include CONTRIBUTING.md SECURITY.md CHANGELOG.md
+recursive-include tests *.py
+recursive-include examples *.py
+include tools/release.py tools/__init__.py
+global-exclude *.sqlite* *.db* *.pyc

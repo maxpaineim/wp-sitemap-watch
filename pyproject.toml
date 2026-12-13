@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wp-sitemap-watch"
+version = "0.1.1"
+description = "Measure when WordPress posts appear in ordinary XML sitemaps and detect later losses."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["wordpress", "sitemap", "monitoring", "publishing"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Programming Language :: Python :: 3 :: Only",
+  "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.scripts]
+wp-sitemap-watch = "wp_sitemap_watch.cli:main"
+
+[tool.setuptools]
+packages = ["wp_sitemap_watch"]
+include-package-data = false

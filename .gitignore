@@ -1,0 +1,14 @@
+# Local project notes and runs
+/BRIEF.md
+/RESEARCH.md
+/dist/
+/build/
+*.egg-info/
+*.sqlite*
+*.db*
+*.json
+.env*
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
